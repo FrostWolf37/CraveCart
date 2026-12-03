@@ -171,3 +171,19 @@
 
 * **Shipped**
 
+* ## 2026-12-3: Day 2 Workshop:
+
+* **Present:**
+	-Dan: Work on presentation
+	-Zach: Vitest, 2nd reviews database
+
+* **Scribe:** Zach
+
+* **Plan**
+	*Goals for today:* (1) Implement 2nd reviews database, (2) Implement Vitest, (3) Implement Playwright, (4) Work on presentation
+
+* **Build**
+	Vitest functional, updated presentation, working on deploying to a host
+
+* **Shipped**
+  feature/testing branch, vitests
