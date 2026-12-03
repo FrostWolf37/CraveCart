@@ -1,190 +1,158 @@
-# TEAMLOG
-
 ## 2026-09-24: Day 2 Workshop:
 
-* **Present:** Vanshika, Emma
-
-* **Scribe:** Emma
-
+* **Present:** Dan, Zach
+* **Scribe:** Zach
 * **Standup**
-  - *Vanshika:* The GitHub repo is working, but she was having a hard time opening the GitHub repo in VScodium. Today, she wanted to fix the issue and find out what is causing the issue. She's not sure whether the problem is with the folder or the files.
-  - *Emma:* Tried to help with getting her repository to open in VSCodium.
 
+  * Zach: Nothing done; Create ideas for capstone; What are we doing today?
+  * Dan: Nothing done; Setup repository; What are we doing today?
 * **Plan**
-  - *Goals for today:*
-    - (1) Make the repo files open properly in Vscodium.
-    - (2) Add semantic HTML code to the index.html file.
 
+  * *Goals for today:* Setup remote git repository, create ideas for website capstone, create basic HTML
 * **Build**
-  - *Shipped:*
-    - Our GitHub repo is finished with a short introduction.
-    - Vanshika finished the HTTP response analysis.
-    - Emma finished the HTTP response analysis.
-    - We also fixed the VScodium issue. The problem was with the folder, so we created a new folder for the repo. After that, the repo opened and worked properly in VScodium.
 
-* **Review:**
-  - *Clean-clone check:* PASS - After creating a new folder for the repo, we were able to open the updated repo in VScodium.
+  * *Shipped:*
+* **Handoff package:** created repository FrostWolf37:"WebProject", created ideas, created basic HTML page
 
-* **Handoff package:**
-  - *Commitments before next Day 2:* Before the next Day 2 session, we will create a new repository for the capstone project to start on Milestone 1.
+  * *Commitments before next Day 2:* None
 
 
 
 ## 2026-10-01: Day 2 Workshop:
-* **Present:** Vanshika, Emma
 
-* **Scribe:** Vanshika
+* **Present:** Dan, Zach
 
-* **Standup**
-  - *Vanshika:* Started working on module 2. Researching how to use flexbox in Grid. 
-  - *Emma:* Started working on module 2. I do not know how the HTML and CSS both work together.
+* **Scribe:**  Dan
+
+* ** Standup:**
+
+	-Dan: Setup Repo with branches(main, develop, feature/index-page); Blocked with locking down a specific theme/concept
+	-Zach: Started basic HTML page with header, small body and footer; 
+		and uploaded to index-page repo; Blocked with styling and learning CSS with JavaScript
 
 * **Plan**
-  - *Goals for today:*
-    - (1) Get familiar with Flexbox and Grid.
-    - (2) Figure it out how the HTML and CSS both work together.
+	*Goals for today:*  (1)Improve more basic aspects of the website. (2) Make HTML code more readable. (3) Read Through Module 2 resources 
+			(4) rename TEAMLOG and add it to our repo
+* ** Build**
+	Renamed the TEAMLOG, began reading through Module 2 resources and added an image onto out index page website.
 
-* **Build**
-  - *Shipped:* Goals 1 and 2.
+* **Shipped**
+	Basic website with image works
 
-* **Review**
-  - *Clean-clone check:* No check needed.
-
-* **Handoff package:**
-  - *Commitments before next Day 2:* Before the next Day 2 session, we will almost complete our warm-up assignment.
+* **Handoff Package**
+	Worked on adding an image and links to our basic index page to start	
 
 
 
 ## 2026-10-08: Day 2 Workshop:
-* **Present:** Vanshika, Emma
 
-* **Scribe:** Emma
+* **Present:** Dan, Zach
 
-* **Standup**
-  - *Vanshika:* Tried to finish assignment 2.
-  - *Emma:* Tried to finish assignment 2, stuck on how to do DOM manipulation.
+* **Scribe:**  Zach
+
+* ** Standup:**
+
+	-Dan: Fixing github branches/histories; assignment work; start CSS and help with HTML
+	-Zach: assignment work; add info to index so we can design CSS;
 
 * **Plan**
-  - *Goals for today:*
-    - (1) Finish assignment 2 if possible.
-    - (2) Start working on the capstone project.
+	*Goals for today:*  (1) Add fluff to HTML (2) Start CSS styling/designing (3) Start assignment work
+* ** Build**
+	Restyled index.html to be more like what we learned in class; created live-sports.html(new branch)
 
-* **Build**
-  - *Shipped:* Goals 1 and 2.
+* **Shipped**
+	Restyled index.html; live-sports.html
 
-* **Review**
-  - *Clean-clone check:* No check needed.
+* **Handoff Package**
 
-* **Handoff package:**
-  - *Commitments before next Day 2:* Before the next Day 2 session, we will get prepared to work on the capstone project.
 
 
 ## 2026-10-15: Day 2 Workshop:
-* **Present:** Vanshika, Emma
 
-* **Scribe:** Vanshika
+* **Present:** Dan, Zach
 
-* **Standup**
-  - *Vanshika:* Try to completing milestone 1.
-  - *Emma:* Also, working on milestone 1.
+* **Scribe:** Dan
+
+* **Standup:**
+	-Dan: Module 2 Assignment work finished, Github fixed and repo is up to date; help with CSS, and start javascript to hand in milestone 1
+	-Zach: Module 2 Assignment work finished, started CSS; Continue working on CSS for milestone 1 project hand in 
 
 * **Plan**
-  - *Goals for today:*
-    - (1) Complete the HTML file for milestone 1.
-    - (2) Also, start working on Css and java.
+	*Goals for today:* (1) Polish CSS file for milestone 1 (2) Create javascript for milestone 1 (3) work on reflection for README file
+
 * **Build**
-  - *Shipped:*  Goal(1)
+	Restyled styles.css so colors appeared and our logo/links are centered on page. Started javascript for drop down menu and search for game cards to appear.  Working for showing first team on card, but not second team yet. Category also isn't working yet.
 
-* **Review**
-  - *Clean-clone check:* No check needed.
+* **Shipped**
+	Restyled index.html, styles.css, apps.js
 
-* **Handoff package:**
-  - *Commitments before next Day 2:* Before the next Day 2 session, we will done with our Milestone 1 project.
+* ** Handoff Package**
+	styles.css, apps.js
 
 
 ## 2026-10-22: Day 2 Workshop:
-* **Present:** Vanshika, Emma
 
-* **Scribe:** Emma
+* **Present:** Dan, Zach
 
-* **Standup**
-  - *Vanshika:* Working on handoff package
-  - *Emma:* Working on handoff package
+* **Scribe:** Zach
+
+* **Standup:**
+	-Dan: Work on LiveSports page; css, javascript, html; start API implementation
+	-Zach: Work on Handoff package; make sure README has the correct info; edit index if needed
 
 * **Plan**
-  - *Goals for today:*
-    - (1) Finish most of handoff package
+	*Goals for today:* (1) Work on LiveSports; (2) Work on Handoff; (3) edit index if needed
 
 * **Build**
-  - *Shipped:* Goal 1
+	Added to liveSports.html, buttons; fixed errors in html with horizontal rules; linked liveSports and index
 
-* **Review**
-  - *Clean-clone check:* No check needed.
+* **Shipped**
+	liveSports.html; fixed error in index.html; linked index.html and liveSports.html
 
-* **Handoff package:**
-  - *Commitments before next Day 2:* Before the next Day 2 session, we will watch videos to get prepared to work on the Module 3 Assignment.
+* ** Handoff Package**
+	Started a summary, what each page does, need to edit it once we finalize how to show the games with the API
 
 
 ## 2026-10-29: Day 2 Workshop:
-* **Present:** Vanshika, Emma
 
-* **Scribe:** Vanshika
+* **Present:** Dan, Zach
 
-* **Standup**
-  - *Vanshika:* Working on module 3.
-  - *Emma:* Working on module 3.
+* **Scribe:** Dan
 
-* **Plan**
-  - *Goals for today:*
-    - (1) Finish module 3.
-* **Build**
-  - *Shipped:* Goal 1
-
-* **Review**
-  - *Clean-clone check:* No check needed.
-
-* **Handoff package:**
-  - *Commitments before next Day 2:* Before the next Day 2 session, we will be working on our milestone 2 and get done with final version of handout package.
-
-
-## 2026-11-05: Day 2 Workshop:
-* **Present:** Vanshika, Emma
-
-* **Scribe:** Emma
-
-* **Standup**
-  - *Vanshika:* Working on milestone 3.
-  - *Emma:* Working on milestone 3.
+* **Standup:**
+	-Dan: Troubleshot the lab from Tuesdays class. Look into Module 3 assignment
+	-Zach: Work on converting our html files to jsx. Try to work on react. Problems we are both having is understanding the react/express workload
 
 * **Plan**
-  - *Goals for today:*
-    - (1) Finish milestone 3.
+	*Goals for today:* (1) Work on understanding react and express (2) try to convert our html files into a jsx for react/express
+
 * **Build**
-  - *Shipped:* Goal 1
+	Trying to figure out how Express and React work with our webpage
 
-* **Review**
-  - *Clean-clone check:* Server works.
+* **Shipped**
+	index.html; liveSports.html
 
-* **Handoff package:**
-  - *Commitments before next Day 2:* Before the next Day 2 session, we will get ready to pitch our project for when we hand it off.
+* **Hand-Off**
+	
 
-## 2026-11-12 Day 2 Workshop:
-* **Present:** Vanshika, Emma
+## 2026-11-12: Day 2 Workshop:
 
-* **Scribe:** Vanshika
+* **Present:** Dan, Zach
 
-* **Standup**
-  - *Vanshika:* Working on HANDOVER.md.
-  - *Emma:* Working on HANDOVER.md.
+* **Scribe:** Zach
+
+* **Standup:**
+	-Dan: Will work on the handover presentation
+	-Zach: Will test on a clean clone, do handover document
 
 * **Plan**
-  - *Goals for today:*
-    - (1) Finish HANDOVER.md
+	*Goals for today:* (1) Presentation (2) Handover document (3) Test on a clean clone
+
 * **Build**
-  - *Shipped:* Goal 1
+	HANDOVER.md in the root folder, contains everything needed by the next group. HandOffPresentation.pptx in the root folder
 
-* **Review**
-  - *Clean-clone check:* Our milestone 2 working properly no error occurred during checking.
+* **Shipped**
+	HANDOVER.md and HandOffPresentation.pptx
 
-* **Handoff package:**
-  - *Commitments before next Day 2:* Before the next Day 2 session, we will working on handover.md file provided by other group.
+* **Hand-Off**
+	HANDOVER.md and presentation
