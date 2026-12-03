@@ -156,3 +156,18 @@
 
 * **Hand-Off**
 	HANDOVER.md and presentation
+
+## 2026-11-19: Day 2 Workshop:
+
+* **Present:**
+	-Dan: Setup new repository and clone new project; work on handoff document
+	-Zach: Test clone of new project
+
+* **Plan**
+	*Goals for today:* (1) Setup GitHub for new project (2) Finish Handover for new project (3) Test new clone for project
+
+* **Build**
+	Set Repo setup for CraveCart Project; worked on HANDOVER.md
+
+* **Shipped**
+
