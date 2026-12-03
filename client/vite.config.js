@@ -7,4 +7,7 @@ export default defineConfig({
     // Forward /api requests to Express, so the browser sees one origin
     proxy: { "/api": "http://localhost:3001" },
   },
+  test: {
+    environment: 'jsdom',
+  },
 });
