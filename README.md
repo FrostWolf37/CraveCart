@@ -42,3 +42,19 @@ For this project, you will need 2 terminals to run the full backend.
     cd client
     npm install
     npm run dev        # http://localhost:5173
+
+## Vitest Unit Test
+
+    cd client
+    npx vitest run src/pages/ProductForm.test.jsx
+
+## Vitest Integration Test
+
+    cd server
+    npx vitest run tests/products.test.js
+    
+## Playwright End-To-End Test
+
+    cd client
+    npm run build
+    npx playwright test
