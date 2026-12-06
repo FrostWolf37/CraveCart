@@ -22,7 +22,7 @@ const clientDistPath = path.join(__dirname, "../client/dist");
 app.use(express.static(clientDistPath));
 
 // Catch-all route so React handles client-side navigation
-app.get("*", (req, res) => {
+app.get("/{*splat}", (req, res) => {
   res.sendFile(path.join(clientDistPath, "index.html"));
 });
 
