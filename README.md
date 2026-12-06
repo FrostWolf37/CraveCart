@@ -57,4 +57,5 @@ For this project, you will need 2 terminals to run the full backend.
 
     cd client
     npm run build
+    npm install -D @playwright/test
     npx playwright test
