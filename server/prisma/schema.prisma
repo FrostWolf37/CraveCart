@@ -21,6 +21,6 @@ model stock {
   quantity Int
   price    Float
   image    String?
-  alt      String
+  alt      String?
   reviews  reviews[]
 }
