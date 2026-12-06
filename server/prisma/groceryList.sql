@@ -10,7 +10,7 @@ CREATE TABLE stock (
 	quantity INTEGER NOT NULL CHECK (quantity >= 0),
 	price FLOAT NOT NULL,
 	image TEXT,
-	alt TEXT NOT NULL
+	alt TEXT
 );
 
 CREATE TABLE reviews (
