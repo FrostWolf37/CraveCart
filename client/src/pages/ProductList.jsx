@@ -32,7 +32,7 @@ export default function ProductList({ search = "", category = "All" }) {
       ) : (
       <ul id="list" class="cards">
         {filteredProducts.map(r => (
-          <li key={r.id}>{r.image && <img src={`/${r.image}`} alt={r.alt} width="120" />}<Link to={`/products/${r.id}`}>{r.name}</Link> · {r.category} · ${r.price.toFixed(2)} · {r.quantity} in stock</li>
+          <li key={r.id}>{r.image && <img src={`/${r.image}`} alt={r.alt|| r.name} width="120" />}<Link to={`/products/${r.id}`}>{r.name}</Link> · {r.category} · ${r.price.toFixed(2)} · {r.quantity} in stock</li>
         ))}
       </ul>
       )}
