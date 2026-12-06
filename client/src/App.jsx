@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link, Route, Routes } from "react-router";
 import ProductList from "./pages/ProductList.jsx";
 import ProductDetail from "./pages/ProductDetail.jsx";
@@ -5,6 +6,8 @@ import ProductForm from "./pages/ProductForm.jsx";
 import './styles.css';
 
 export default function App() {
+  const [search, setSearch] = useState("");
+  const [category, setCategory] = useState("All");
   return (
     <>
 		<meta charSet="utf-8" />
@@ -37,14 +40,14 @@ export default function App() {
   <div className="top-section">
     <section id="look-up">
       <h2>Craving something?</h2>
-      <form className="controls" role="search">
+      <form className="controls" role="search" onSubmit={(e) => e.preventDefault()}>
         <div className="field">
           <label htmlFor="search">Search by name</label>
-          <input id="search" type="search" placeholder="e.g., bananas" />
+          <input id="search" type="search" placeholder="e.g., bananas" value={search} onChange={(e) => setSearch(e.target.value)} />
         </div>
         <div className="field">
           <label htmlFor="category">Category</label>
-          <select id="category">
+			<select id="category" value={category}  onChange={(e) => setCategory(e.target.value)}>
             <option value="All">All</option>
             <option value="Fruits">Fruits</option>
             <option value="Vegetables">Vegetables</option>
@@ -87,7 +90,7 @@ export default function App() {
 	<nav><Link to="/products/new">Add a product</Link></nav>
 </>
         <Routes>
-          <Route path="/" element={<ProductList />} />
+          <Route path="/" element={<ProductList search={search} category={category} />} />
           <Route path="/products/new" element={<ProductForm />} />
           <Route path="/products/:id" element={<ProductDetail />} />
           <Route path="/products/:id/edit" element={<ProductForm />} />
