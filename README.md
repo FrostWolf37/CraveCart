@@ -2,6 +2,7 @@
 
 ## **Names**: Dan and Zach
 ### **Original Authors**: Vanshika and Emma
+### **Live Website:** https://cravecart-1-n3iy.onrender.com/
 
 ## Database Rationale
 
@@ -10,6 +11,8 @@ To replace the inherited project's temporary in-memory array, we connected Crave
 The main trade-off we made in our database design was choosing strict data validation over flexibility. In `groceryList.sql`, we set `NOT NULL` rules on our required columns along with SQL `CHECK` constraints that limit `category` to seven specific grocery aisles (`Fruits`, `Vegetables`, `Dairy`, `Bakery`, `Meat & Seafood`, `Beverages`, and `Snacks`) and prevent `quantity` from ever going below zero (`quantity >= 0`). Putting these rules straight into the database guarantees that bad data gets blocked even if something slips past the front-end form validation in `ProductForm`. The downside is that adding a new grocery aisle later on isn't as simple as typing it into the app—we would have to update the `CHECK` constraint in our table schema first.
 
 Overall, backing a single `stock` table with SQLite gives CraveCart reliable persistence across server restarts while keeping the database easy to understand, test, and reset during development.
+
+When switching our server over to remote hosting site so it can be publicly accessible, we ran into an issue with our creation of new products. When developing the database, we made the image optional, as we didn't have an input to upload on the front-end, but we left the alt text as required, which we also didn't have an input for. This made it so no products could be created as it would be blocked requiring the alt text. We later made the alt text and image optional, which if we keep working on this site, can add an input spot for uploading new images and the alt text.
 
 ## **Project Description**:
 
