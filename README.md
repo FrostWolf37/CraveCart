@@ -4,6 +4,12 @@
 ### **Original Authors**: Vanshika and Emma
 ### **Live Website:** https://cravecart-1-n3iy.onrender.com/
 
+## Future Goals
+
+To implement the second `reviews` table into our `ProductDetails` page, the table and data is implemented in the `.SQL` and `prisma.schema`, but it is not implemented on the front end of the site.
+Add authentication for user login, making it so only an `admin` account can actually make changes to the site, but a `user` account can still view.
+Eventually implement a grocery list feature, where each user login can have a cart to add products into, and it will give the total price of the items.
+
 ## Database Rationale
 
 To replace the inherited project's temporary in-memory array, we connected CraveCart to a SQLite database using a single `stock` table. Every item in our grocery store shares the exact same basic details—an auto-incrementing `id`, `name`, `category`, `quantity`, `price`, `image` path, and `alt` text. Storing all 35 seeded products in one `stock` table keeps our Express `/api/products` queries simple and fast without needing extra table joins just to load `ProductList` or `ProductDetail`.
