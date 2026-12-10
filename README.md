@@ -70,3 +70,7 @@ For this project, you will need 2 terminals to run the full backend.
     npm run build
     npm install -D @playwright/test
     npx playwright test
+
+## Deploying on Render
+    Deploy Start Command node server/index.js
+    Build Command npm --prefix client install && npm --prefix client run build && cd server && npm install && npm install @prisma/client@6 && npm install --save-dev prisma@6 && npx prisma generate && npx prisma db push && node prisma/seed.js
