@@ -7,7 +7,9 @@
 ## Future Goals
 
 To implement the second `reviews` table into our `ProductDetails` page, the table and data is implemented in the `.SQL` and `prisma.schema`, but it is not implemented on the front end of the site.
+
 Add authentication for user login, making it so only an `admin` account can actually make changes to the site, but a `user` account can still view.
+
 Eventually implement a grocery list feature, where each user login can have a cart to add products into, and it will give the total price of the items.
 
 ## Database Rationale
